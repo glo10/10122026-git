@@ -1,10 +1,13 @@
-# **/ peu importe le niveau où se trouve le dossier
+# # commentaire dans .gitignore cad la ligne commençant par # n'est pas interprêté
+
+# **/ peu importe le niveau où se trouve le dossier s'il porte ce nom, il sera ignoré
 **/admin
 **/corrections
 daily.md
 .vscode
+# tous les fichiers avec une extension .exe
+*.exe 
 # *excalidraw => tous les fichiers qui finissent par excalidraw
-*.exe
 *excalidraw
 demos/v0
 schemas/v0
