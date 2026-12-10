@@ -1,0 +1,10 @@
+# **/ peu importe le niveau où se trouve le dossier
+**/admin
+**/corrections
+daily.md
+.vscode
+# *excalidraw => tous les fichiers qui finissent par excalidraw
+*.exe
+*excalidraw
+demos/v0
+schemas/v0
