@@ -12,11 +12,13 @@
 
 1. Créez un nouveau dossier de travail
 
-2. Initialisez un dépôt git
+2. Initialisez un dépôt git sur ce nouveau dossier de travail
 
-3. Effectuez la liaison entre votre dépôt local et le dépôt distant sur GitHub, GitLab ou BitBucket
-- Il faut créer un nouveau dépôt GitHub
-- Ensuite en local, effectuez la commande `git remote add origin [URL_GITHUB_DEPOT_DISTANT]`, en remplaçant *[URL_GITHUB_DEPOT_DISTANT]* par votre URL par exemple par *https://github.com/glo10/10122026_git*
+3. Depuis GitHub et à partir de votre compte, créez un nouveau reposirtoy, cf. les images d'illustrations ci-dessous et effectuez la liaison entre votre dépôt local et le dépôt distant sur GitHub à l'aide de la commande `git remote add origin [URL_GITHUB_DEPOT_DISTANT]`, en remplaçant *[URL_GITHUB_DEPOT_DISTANT]* par votre URL par exemple par *https://github.com/glo10/10122026_git*
+
+![1](./img/create_repo-0.PNG)
+![2](./img/create-repo-2.png)
+![3](./img/create-repo-2.png)
 
 4. Créez un fichier *.gitignore* excluant le dossier *img*.
 

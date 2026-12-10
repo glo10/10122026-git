@@ -1,5 +1,5 @@
-config
-admin
-# ou bien 
-**/config
-**/admin 
+config/
+admin/
+# ou bien ignorer tous les sous-dossiers qui vont avoir le nom config/ ou admin/ 
+**/config/
+**/admin/
