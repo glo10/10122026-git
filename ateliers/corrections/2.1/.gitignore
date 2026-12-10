@@ -1,0 +1,5 @@
+config
+admin
+# ou bien 
+**/config
+**/admin 
