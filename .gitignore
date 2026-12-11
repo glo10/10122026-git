@@ -2,7 +2,7 @@
 
 # **/ peu importe le niveau où se trouve le dossier s'il porte ce nom, il sera ignoré
 **/admin
-# **/corrections
+**/corrections
 daily.md
 .vscode
 # tous les fichiers avec une extension .exe
