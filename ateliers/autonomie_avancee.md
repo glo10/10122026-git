@@ -85,84 +85,84 @@
 
 ##### Cas particulier  de léditeur VIM
 
-24. Tapez sur la touche *Echap* puis sur la lettre `i` pour passer en mode édition.
+1. Tapez sur la touche *Echap* puis sur la lettre `i` pour passer en mode édition.
 
-25. Modifier votre message de commit
+2. Modifier votre message de commit
 
-26. Tapez sur le bouton `Echap` pour quitter le mode d'édition.
+3. Tapez sur le bouton `Echap` pour quitter le mode d'édition.
 
-27. Tapez sur les touches `:x` pour enregistrer les modifications et quitter l'éditeur.
+4. Tapez sur les touches `:x` pour enregistrer les modifications et quitter l'éditeur.
 
 ---
 
 ### Partie 4 : fusion des branches
 
-28. Fusionnez la branche *feature/j1/p1* dans la branche *main*.
+24. Fusionnez la branche *feature/j1/p1* dans la branche *main*.
 - En cas de conflit, résolvez le conflit en lisant le diapo du cours 57
 
-29. Fusionnez la branche *feature/j1/p2* dans la branche *main*.
+25. Fusionnez la branche *feature/j1/p2* dans la branche *main*.
 - En cas de conflit, résolvez le conflit en lisant le diapo du cours 57
 
-30. Créez une nouvelle branche *feature/j1/p4* à partir de la branche *main* propre.
+26. Créez une nouvelle branche *feature/j1/p4* à partir de la branche *main* propre.
 
-31. Modifiez le fichier *README.md* en ajoutant d'autres objets.
+27. Modifiez le fichier *README.md* en ajoutant d'autres objets.
 
-32. Effectuez un commit en respectant les bonnes pratiques.
+28. Effectuez un commit en respectant les bonnes pratiques.
 
-33. Fusionnez la branche *feature/j1/p4* dans la branche *main*.
+29. Fusionnez la branche *feature/j1/p4* dans la branche *main*.
 
-34. Envoyez toutes vos modifications (branches *feature/j1/p1*, *feature/j1/p2*, *feature/j1/p4* et *main*) vers votre dépôt distant GitHub.
+30. Envoyez toutes vos modifications (branches *feature/j1/p1*, *feature/j1/p2*, *feature/j1/p4* et *main*) vers votre dépôt distant GitHub.
 
 ---
 
 ### Partie 5 : Dépôt distant
 
 Depuis votre compte GitHub, à partir du dépôt où vous avez envoyé précédemment votre travail.
-35. Créez une nouvelle branche *feature/j1/p5* à partir de la branche *main* depuis GitHub.
+31. Créez une nouvelle branche *feature/j1/p5* à partir de la branche *main* depuis GitHub.
 
-36. Modifiez le fichier *README.md* en ajoutant encore d'autres objets depuis GitHub et effectuez votre commit.
+32. Modifiez le fichier *README.md* en ajoutant encore d'autres objets depuis GitHub et effectuez votre commit.
 
-37. A partir d'ici, toutes les opérations se font en local, récupérez les modifications du dépôt distant (aide commande à effectuer `git checkout -b feature/j1/p5 --track origin/feature/j1/p5`).
+33. A partir d'ici, toutes les opérations se font en local, récupérez les modifications du dépôt distant (aide commande à effectuer `git checkout -b feature/j1/p5 --track origin/feature/j1/p5`).
 
-38. Fusionnez la branche *feature/j1/p5* dans la branche *main* en local.
+34. Fusionnez la branche *feature/j1/p5* dans la branche *main* en local.
 
 ---
 
 ### Partie 6 : mettre de côté les modifications en cours
 
-39. Créez une nouvelle branche nommée *feature/j1/p6* à partir de la branche *main* en local.
+35. Créez une nouvelle branche nommée *feature/j1/p6* à partir de la branche *main* en local.
 
-40. Modifiez le fichier *README.md*  en ajoutant d'autres objets.
+36. Modifiez le fichier *README.md*  en ajoutant d'autres objets.
 
-41. Mettez votre travail de côté (à l'aide de la commande `git stash`)
+37. Mettez votre travail de côté (à l'aide de la commande `git stash`)
 
 ---
 
 ### Partie 7 : tag et application des modifications mises de côté
 
-42. Créez une nouvelle branche nommée *feature/j1/p7*  à partir de votre branche *main*.
+38. Créez une nouvelle branche nommée *feature/j1/p7*  à partir de votre branche *main*.
 
-43. Modifiez le fichier *README.md* en ajoutant encore d'autres objets.
+39. Modifiez le fichier *README.md* en ajoutant encore d'autres objets.
 
-44. Effectuez un commit en respectant les bonnes pratiques
+40. Effectuez un commit en respectant les bonnes pratiques
 
-45. Revenez sur la branche *feature/j1/p6*.
+41. Revenez sur la branche *feature/j1/p6*.
 
-46. Récupérez le travail mis de côté (`git stash apply`) et effectuez un nouveau commit
+42. Récupérez le travail mis de côté (`git stash apply`) et effectuez un nouveau commit
 
-47. Fusionnez la branche *feature/j1/p6* dans votre branche *feature/j1/p7*.
+43. Fusionnez la branche *feature/j1/p6* dans votre branche *feature/j1/p7*.
 
-48. Résolvez le conflit et effectuez un commit de résolution de conflit.
+44. Résolvez le conflit et effectuez un commit de résolution de conflit.
 
-49. Fusionnez la branche *feature/j1/p7* dans la branche *main*.
+45. Fusionnez la branche *feature/j1/p7* dans la branche *main*.
 
-50. Ajoutez une version(tag) au dernier commit (`git tag v1.0.0`)
+46. Ajoutez une version(tag) au dernier commit (`git tag v1.0.0`)
 
-51. Analysez l'état de votre dépôt à l'aide de la commande `git log`
+47. Analysez l'état de votre dépôt à l'aide de la commande `git log`
 
-52. Envoyez toutes vos branches locales vers votre dépôt distant GitHub 
+48. Envoyez toutes vos branches locales vers votre dépôt distant GitHub 
 
-53. En local, supprimez toutes les branches sauf la branche *main* (pour supprimer une branche `git branch -d branch_name`)
+49. En local, supprimez toutes les branches sauf la branche *main* (pour supprimer une branche `git branch -d branch_name`)
 
 PS : avec l'option `-d`, s'il y a des travaux qui n'ont pas été mergé sur la branche principale, *Git* empêchera la suppression. 
 Avec l'option `-D`, la suppression est immédiate peu importe l'état de la branche.
@@ -173,15 +173,15 @@ Avec l'option `-D`, la suppression est immédiate peu importe l'état de la bran
 
 Un collègue est très intéressé par l'un de vos objets que vous avez ajouté précédemment et l'aimerait le récupérer sur un autre projet à lui.
 
-54. Depuis la documentation de la commande `git format-patch`, créez un patch de plusieurs commit incluant le commit ayant ajouté le fameux objet dans le projet. L'extraction de votre patch doit se faire dans le dossier */patches* à la racine de votre projet.
+50. Depuis la documentation de la commande `git format-patch`, créez un patch de plusieurs commit incluant le commit ayant ajouté le fameux objet dans le projet. L'extraction de votre patch doit se faire dans le dossier */patches* à la racine de votre projet.
 
-55. Créez un nouveau projet *Git*, en dehors du projet en cours.
+51. Créez un nouveau projet *Git*, en dehors du projet en cours.
 
-56. Effectuez un premier commit sur ce nouveau dépôt.
+52. Effectuez un premier commit sur ce nouveau dépôt.
 
-57. Copiez/collez le dossier *patches/* d'un dépôt (celui d'extraction) à l'autre (vers le nouveau, celui qui va l'appliquer) 
+53. Copiez/collez le dossier *patches/* d'un dépôt (celui d'extraction) à l'autre (vers le nouveau, celui qui va l'appliquer) 
 
-58. Appliquez uniquement le patch ayant introduit le fameux objet et ignorez les autres fichiers du dossier */patches*.
+54. Appliquez uniquement le patch ayant introduit le fameux objet et ignorez les autres fichiers du dossier */patches*.
 
 ---
 
@@ -195,30 +195,30 @@ PS : Partie I à V en local, Partie VI depuis GitHub
 
 ### Partie 1 : planter le décor
 
-59. Créez un nouveau projet *Git*
+55. Créez un nouveau projet *Git*
 
-60. Pour chaque élément, créez une nouvelle branche et ajoutez le contenu puis effectuez un commit.
+56. Pour chaque élément, créez une nouvelle branche et ajoutez le contenu puis effectuez un commit.
 Les différents fichiers sont :
 - **TODO.md**
 - **menu.md**
 - **playlist.md**
 - **animation.md**
 
-61. Votre entourage vous demande de créer une nouvelle playlist, vous décidez de créer une nouvelle playlist dans une nouvelle branche avec toujours la même appellation (playlist.md) et au même emplacement dans votre arborescence des dossiers
+57. Votre entourage vous demande de créer une nouvelle playlist, vous décidez de créer une nouvelle playlist dans une nouvelle branche avec toujours la même appellation (playlist.md) et au même emplacement dans votre arborescence des dossiers
 
-62. Vous avez fini de remplir le contenu de vos fichiers depuis leur branche respective, vous décidez de tout fusionner dans *main* et résoudre le conflit sur les playlists
+58. Vous avez fini de remplir le contenu de vos fichiers depuis leur branche respective, vous décidez de tout fusionner dans *main* et résoudre le conflit sur les playlists
 
 ### Partie 2 : modifier votre historique
 
-63. Vous décidez de faire un rebase pour n'avoir qu'un seul commit de toutes les modifications que vous avez effectué sur votre projet en utilisant la commande `git rebase --help` pour lire la documentation de cette commande et bien l'utiliser dans notre contexte
+59. Vous décidez de faire un rebase pour n'avoir qu'un seul commit de toutes les modifications que vous avez effectué sur votre projet en utilisant la commande `git rebase --help` pour lire la documentation de cette commande et bien l'utiliser dans notre contexte
 
 ### Partie 3 : partager votre travail dans un dossier d'extraction
 
-64. Votre ami(e) vous demande de lui partager des fichiers d'extractions de votre travail pour qu'il puisse les s'inspirer de votre travail pour ses préparatifs.
+60. Votre ami(e) vous demande de lui partager des fichiers d'extractions de votre travail pour qu'il puisse les s'inspirer de votre travail pour ses préparatifs.
 
 ### Partie 4 : Mettre de côté les films et séries
 
-65. Vous créez une nouvelle branche pour faire une sélection des films et séries à regarder durant ses vacances de fin d'année dans un fichier *netflix.md*.
+61. Vous créez une nouvelle branche pour faire une sélection des films et séries à regarder durant ses vacances de fin d'année dans un fichier *netflix.md*.
 A 20% de la fin de cette liste, votre entourage vous demande de modifier la playlist. Pour ne pas perdre votre travail en cours, vous avez décidé :
 - tout d'abord, de mettre de côté vos modifications
 - ensuite, de modifier la playlist
@@ -226,19 +226,19 @@ A 20% de la fin de cette liste, votre entourage vous demande de modifier la play
 
 ### Partie 5 : tags
 
-66. Vous décidez de versionner votre projet en y ajout des tags
+62. Vous décidez de versionner votre projet en y ajout des tags
 
 ### Partie 6 : GitHub
 
-67. Vous créez un dépôt distant ***PUBLIC*** sur GitHub pour envoyer tout votre travail
+63. Vous créez un dépôt distant ***PUBLIC*** sur GitHub pour envoyer tout votre travail
 
-68. Depuis GitHub, vous créez une nouvelle branche pour apporter une correction à votre menu
+64. Depuis GitHub, vous créez une nouvelle branche pour apporter une correction à votre menu
 
-69. Vous récupérez cette nouvelle branche en local pour y ajouter vos corrections
+65. Vous récupérez cette nouvelle branche en local pour y ajouter vos corrections
 
 ### Partie 7 : *issue*
 
-70. Vous partagez votre dépôt distant à **glo10**(invitation collaborateur sur GitHub avec le pseudo glo10) pour lui demander son avis en créant une issue depuis GitHub et l ›assigner à *glo10*.
+66. Vous partagez votre dépôt distant à **glo10**(invitation collaborateur sur GitHub avec le pseudo glo10) pour lui demander son avis en créant une issue depuis GitHub et l ›assigner à *glo10*.
 
 #### Aide pour créer un *issue*
 
@@ -247,11 +247,11 @@ A 20% de la fin de cette liste, votre entourage vous demande de modifier la play
 
 ### Partie 8 : défaire et modifier un commit
 
-71. Finalement, les films et séries s'avèrent ne pas être une bonne idée, vous préférez faire des activités à l'extérieur, vous décidez de défaire uniquement les changements effectués lors de l'ajout du fichier *netflix.md*
+67. Finalement, les films et séries s'avèrent ne pas être une bonne idée, vous préférez faire des activités à l'extérieur, vous décidez de défaire uniquement les changements effectués lors de l'ajout du fichier *netflix.md*
 Répondez à cette question sur les scénarios ci-dessous sans les implémenter forcément :
 - scenario 1 : Les modifications n'ont pas été envoyées sur *GitHub* et vous n'avez pas effectué de fusion dans la branche *main*
 - scenario 2 : même conditions que l'scenario 1 à la différence que vous souhaitiez garder la branche feature/netflix dans votre projet sans conserver les modifications effectuées
 - scenario 3 : vous avez envoyé les modifications de la branche *feature/netflix* sur *GitHub*
 - scenario 4 : vous avez fait un merge de *feature/netflix* dans *main*
 
-72. Le message de commit crée lors de l'action précédente ne vous convient pas, vous décidez de le supprimer ou de le modifier avant d'envoyer vos dernières mises à jour en ligne.
+68. Le message de commit crée lors de l'action précédente ne vous convient pas, vous décidez de le supprimer ou de le modifier avant d'envoyer vos dernières mises à jour en ligne.
